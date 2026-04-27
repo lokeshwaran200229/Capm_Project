@@ -3,7 +3,7 @@ namespace External.db;
 using { API_BUSINESS_PARTNER as s4  } from '../srv/external/API_BUSINESS_PARTNER.csn';
 //it convert to tabale during runtime in hana ,hana connect with many table 
 
-entity Employe{
+  entity Employe{
    key EmpID : String;
     Ename : String;
     gender : String;
