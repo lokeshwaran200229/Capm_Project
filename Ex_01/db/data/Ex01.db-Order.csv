@@ -1,0 +1,11 @@
+ID,Order_Name,Order_item,old_Order_price,cur_Order_price,Cus_name,Status
+1,Order_101,Laptop,55000,52000,Rahul,pending
+2,Order_102,Smartphone,20000,18500,Priya,approved
+3,Order_103,Headphones,3000,2500,Arjun,Pending
+4,Order_104,Tablet,25000,23000,Sneha,reject
+5,Order_105,Smartwatch,8000,7500,Karan,approved
+6,Order_106,Camera,45000,42000,Meena,approved
+7,Order_107,Keyboard,1500,1200,Vikram,reject
+8,Order_108,Monitor,12000,11000,Aisha,Pending
+9,Order_109,Mouse,800,650,Rohit,approced
+10,Order_110,Printer,10000,9500,Divya,pending

@@ -1,0 +1,3 @@
+vehicleID,modelName,price,status,OLDprice,NEWprice,CRNTprice,dealer_dealerID
+V001,Honda City,1200000,available,1100000,1200000,1180000,D001
+V002,Hyundai Creta,1500000,pending,1450000,1500000,1480000,D002
